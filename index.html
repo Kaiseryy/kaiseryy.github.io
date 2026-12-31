@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="plain">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -20,27 +20,43 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kai Zhang","url":"https://kaiseryy.github.io/","description":"Master’s student in computer science at UC San Diego, working on LLM agents.","affiliation":{"@type":"CollegeOrUniversity","name":"University of California San Diego"},"sameAs":["https://github.com/Kaiseryy"]}</script>
 <link rel="preload" href="fonts/is.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
 </head>
-<body data-at="hero">
-<canvas id="bed" aria-hidden="true"></canvas>
-<header><a class="me" href="#top">Kai Zhang</a><nav aria-label="Sections"><a href="#interests">Interests</a><a href="#background">Background</a><a href="#contact">Contact</a><a href="cv.html">CV</a></nav></header>
-<div id="track" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<body>
+<header><canvas id="bed" aria-hidden="true"></canvas><h1>Kai Zhang</h1><i></i></header>
 <main>
-  <section class="hero" id="top"><h1 data-cut>Kai Zhang</h1><div class="say calm"><p class="lead">I am a master’s student in computer science at UC&nbsp;San&nbsp;Diego, working on LLM agents.</p></div></section>
-  <section class="theme" data-scene="memory" id="interests"><h2 data-cut>Agent<br>memory</h2><p class="calm">I am interested in how an agent’s own notes shape what it does later, and how agents improve themselves through them.</p></section>
-  <section class="theme" data-scene="safety"><h2 data-cut>Safety and<br>reliability</h2><p class="calm">I want to know when agents fail as they act through tools, and why.</p></section>
-  <section class="theme" data-scene="research"><h2 data-cut>Agents that<br>do research</h2><p class="calm">I am curious what AI systems decide when they run science, on what evidence, and where people step in.</p></section>
-  <section class="background" id="background"><h2 class="vh">Background</h2><dl class="calm">
-    <div data-from="2026" data-to="2027" data-open><dt>2026 to now</dt><dd><b>University of Arizona</b>Remote research assistant with <a href="https://infosci.arizona.edu/person/lingyao-li">Prof.&nbsp;Lingyao&nbsp;Li</a>, leading a project on LLM agents</dd></div>
-    <div data-from="2026" data-to="2027" data-open><dt>2026 to now</dt><dd><b>University of Alabama</b>Remote research assistant with <a href="https://runlongyu.github.io">Prof.&nbsp;Runlong&nbsp;Yu</a>, on how AI systems that do science are built and tested</dd></div>
-    <div data-from="2024" data-to="2024"><dt>2024</dt><dd><b>ByteDance</b>AI content quality intern, Doubao</dd></div>
-    <div data-from="2023" data-to="2023"><dt>2023</dt><dd><b>Chinese Academy of Sciences</b>Research intern, Institute of Automation</dd></div>
-    <div data-from="2026" data-to="2028"><dt>2026 to 2028</dt><dd><b>UC San Diego</b>M.S. in Computer Science</dd></div>
-    <div data-from="2023" data-to="2026"><dt>2023 to 2026</dt><dd><b>University of Huddersfield</b>B.Sc. (Honours) in Computer Science, First-Class</dd></div></dl><div id="years" aria-hidden="true"></div></section>
-  <section class="contact" id="contact"><h2 class="vh">Contact</h2><a class="mail" data-cut href="mailto:kaz044@ucsd.edu">kaz044<wbr>@ucsd.edu</a><div class="calm"><p class="play">Nobody drew these lines. <span id="count">Many</span> simple agents walk over a bed of dry pigment, and each one only follows the marks that others have left. I chose the letters and where they set out.</p><p class="more"><a href="https://github.com/Kaiseryy">GitHub</a><a href="cv.html">CV</a></p></div></section>
+  <section class="intro">
+    <div class="bio">
+      <p>I am a master’s student in computer science at UC&nbsp;San&nbsp;Diego. I work on LLM agents: what they remember, when they fail, and how to make them safe and reliable enough to act on their own.</p>
+      <p>I am also a remote research assistant with <a href="https://infosci.arizona.edu/person/lingyao-li">Prof.&nbsp;Lingyao&nbsp;Li</a> at the University of Arizona and <a href="https://runlongyu.github.io">Prof.&nbsp;Runlong&nbsp;Yu</a> at the University of Alabama. Before San Diego, I studied computer science at the University of Huddersfield in the UK.</p>
+    </div>
+    <ul class="links"><li><a href="mailto:kaz044@ucsd.edu">kaz044@ucsd.edu</a></li><li><a href="https://github.com/Kaiseryy">GitHub</a></li><li><a href="cv.html">CV</a></li></ul>
+  </section>
+  <section><h2>Research interests</h2>
+    <dl class="three">
+      <div><dt>Agent memory</dt><dd>How an agent’s own notes shape what it does later, and how agents improve themselves through them.</dd></div>
+      <div><dt>Safety and reliability</dt><dd>When agents fail as they act through tools, and why.</dd></div>
+      <div><dt>Agents that do research</dt><dd>What AI systems decide when they run science, on what evidence, and where people step in.</dd></div>
+    </dl>
+  </section>
+  <div class="two">
+  <section><h2>Experience</h2>
+    <dl class="rows">
+      <div><dt>University of Arizona</dt><dd>Remote research assistant, leading a project on LLM agents</dd><dd class="when">Nov 2026 to now</dd></div>
+      <div><dt>University of Alabama</dt><dd>Remote research assistant, on how AI systems that do science are built and tested</dd><dd class="when">Nov 2026 to now</dd></div>
+      <div><dt>ByteDance</dt><dd>AI content quality intern, Doubao</dd><dd class="when">May to Jun 2024</dd></div>
+      <div><dt>Chinese Academy of Sciences</dt><dd>Research intern, Institute of Automation</dd><dd class="when">Mar to May 2023</dd></div>
+    </dl>
+  </section>
+  <section><h2>Education</h2>
+    <dl class="rows">
+      <div><dt>UC San Diego</dt><dd>M.S. in Computer Science</dd><dd class="when">2026 to 2028</dd></div>
+      <div><dt>University of Huddersfield</dt><dd>B.Sc. (Honours) in Computer Science, <span class="nb">First-Class</span></dd><dd class="when">2023 to 2026</dd></div>
+    </dl>
+  </section>
+  </div>
 </main>
-<label id="mem"><span>How long marks last</span><input type="range" min="0" max="1" step="0.001" value="0.5"><output></output></label>
-<script src="trails.js"></script>
+<footer><p>Nobody drew the lines around my name. Thousands of simple agents wear them into the pigment, each one following the marks that others have left. Move across them and they will follow you.</p></footer>
+<script src="home.js"></script>
 </body>
 </html>
