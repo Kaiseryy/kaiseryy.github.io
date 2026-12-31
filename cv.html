@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kai Zhang, curriculum vitae</title><meta name="theme-color" content="#1230b4"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:CV;src:url(fonts/is.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+@page{size:letter;margin:.45in .7in}
+:root{--bg:#1230b4;--ink:#f4f4f1;--soft:#cfd8ff;--line:#4a66d8}
+*{box-sizing:border-box}html{background:var(--bg);color:var(--ink);font:430 16px/1.5 CV,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0 auto;max-width:800px;padding:clamp(28px,6vw,72px) 20px 80px}
+h1,h2,h3,p,ul{margin:0;padding:0}
+nav{margin-bottom:clamp(28px,6vw,64px);font-weight:600}
+h1{font-size:clamp(56px,11vw,112px);line-height:.92;font-weight:700;font-stretch:75%;letter-spacing:-.025em}h1+p{margin-top:1.1em}
+h2{font-size:24px;line-height:1.2;font-weight:700;font-stretch:75%;margin:2.1em 0 .7em;padding-top:.7em;border-top:1px solid var(--line)}
+h3{font-size:1em;line-height:1.4;font-weight:680}
+.r{display:flex;justify-content:space-between;gap:4px 24px;margin-top:1.1em}h2+.r{margin-top:0}.r span{white-space:nowrap;color:var(--soft)}
+ul{padding-left:1.15em}li{margin-top:.35em}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}:focus-visible{outline:2px solid;outline-offset:4px}
+@media (max-width:640px){.r{flex-direction:column}}
+@media print{:root{--bg:#fff;--ink:#14120f;--soft:#55504a;--line:#c9c5bd}html{font-size:9pt;line-height:1.27}body{padding:0;max-width:none}nav{display:none}h1{font-size:26pt}h1+p{margin-top:3pt}h2{font-size:11.5pt;margin:8.5pt 0 3pt;padding-top:4pt}.r{margin-top:4.5pt}li{margin-top:1.2pt}}
+</style></head><body>
+<nav><a href="index.html">Back to the page</a> &nbsp; <a href="cv.pdf">PDF</a></nav>
+<h1>Kai Zhang</h1>
+<p><a href="mailto:kaz044@ucsd.edu">kaz044@ucsd.edu</a>, San Diego, CA. <a href="https://github.com/Kaiseryy">github.com/Kaiseryy</a></p>
+<h2>Research interests</h2>
+<p>LLM agents and agent memory, including self-improving agents; safety and reliability of agents; large language models and multimodal models.</p>
+<h2>Education</h2>
+<div class="r"><h3>University of California San Diego, M.S. in Computer Science</h3><span>Sep 2026 to Jun 2028 (expected)</span></div>
+<div class="r"><h3>University of Huddersfield, United Kingdom, B.Sc. (Honours) in Computer Science</h3><span>Sep 2023 to Jun 2026</span></div>
+<p>First-Class Honours</p>
+<h2>Research experience</h2>
+<div class="r"><h3>Remote Research Assistant, University of Arizona</h3><span>Nov 2026 to present</span></div>
+<p>Sociotechnical AI Lab, College of Information Science. Advisor: Prof. Lingyao Li</p>
+<ul><li>Lead a project on LLM agents, designing and running controlled experiments on public agent benchmarks.</li>
+<li>Contribute to the lab’s work on agent evaluation and AI for health.</li></ul>
+<div class="r"><h3>Remote Research Assistant, University of Alabama</h3><span>Nov 2026 to present</span></div>
+<p>Advisor: Prof. Runlong Yu</p>
+<ul><li>Study AI systems that carry out scientific research: what they decide, on what evidence, and where people step in.</li>
+<li>Built detailed case studies of systems including AlphaEvolve, AI Co-Scientist, AI Scientist v2, Coscientist and Agent Laboratory.</li></ul>
+<div class="r"><h3>Research Intern, Institute of Automation, Chinese Academy of Sciences</h3><span>Mar to May 2023</span></div>
+<ul><li>Built a test harness that logged the intermediate stages of a lane detection pipeline and traced about 40% of failures to low-contrast or noisy inputs, then addressed them with scene-dependent thresholding and denoising.</li></ul>
+<h2>Industry experience</h2>
+<div class="r"><h3>AI Content Quality Intern, ByteDance, Fuzhou</h3><span>May to Jun 2024</span></div>
+<ul><li>Evaluated the Doubao language model on user-intent recognition and identified short, ambiguous queries as the main failure mode.</li>
+<li>Revised prompts to raise intent accuracy by 18% (relative) and built Python pre-screening tools that cut manual review by 40%.</li></ul>
+<h2>Projects</h2>
+<ul><li><b>Language model from scratch.</b> Following the open-source MiniMind project, pretrained a decoder-only Transformer in PyTorch on one consumer GPU, then applied supervised fine-tuning, LoRA, DPO and distillation. Implemented RoPE, GQA, RMSNorm, SwiGLU and a Mixture-of-Experts variant.</li></ul>
+<h2>Skills</h2>
+<p>Python, C/C++, Java, SQL, MATLAB; PyTorch, Hugging Face Transformers, Gymnasium, MuJoCo, TensorFlow, scikit-learn, OpenCV; Git, Linux, LaTeX</p>
+</body></html>
