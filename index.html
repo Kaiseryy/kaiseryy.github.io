@@ -21,7 +21,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kai Zhang","url":"https://kaiseryy.github.io/","image":"https://kaiseryy.github.io/og.jpg","description":"Master’s student in computer science at UC San Diego, working on LLM agents.","affiliation":{"@type":"CollegeOrUniversity","name":"University of California San Diego"},"sameAs":["https://github.com/Kaiseryy"]}</script>
 <link rel="preload" href="fonts/is.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/pigment.webp" as="image">
-<link rel="stylesheet" href="site.css?v=7">
+<link rel="stylesheet" href="site.css?v=8">
 <link rel="preload" href="assets/portrait.webp" as="image">
 </head>
 <body>
@@ -40,15 +40,16 @@
 <section class="wrap"><div class="head"><h2>Research interests</h2><a href="research.html">More on my research</a></div>
   <div class="bed strip" data-bed="strip" role="img" aria-label="White lines worn into blue pigment. On the left they loop out from one point and come back to it, in the middle they part around two circles, on the right they join scattered points"></div>
   <div class="cards under-strip">
-    <a class="card" href="research.html#memory"><div class="pic" data-bed="loops" role="img" aria-label="White loops worn into blue pigment, all leaving from one point and coming back to it" style="background-image:url(assets/loops.webp)"></div><h3>Agent memory</h3><p>How an agent’s own notes shape what it does later, and how agents improve themselves through them.</p></a>
+    <a class="card" href="research.html#memory"><div class="pic" data-bed="loops" role="img" aria-label="White loops worn into blue pigment, all leaving from one point and coming back to it" style="background-image:url(assets/loops.webp)"></div><h3>Agent memory</h3><p>How an agent’s own notes shape what it does next, and how agents can improve themselves through their own experience.</p></a>
     <a class="card" href="research.html#safety"><div class="pic" data-bed="detour" role="img" aria-label="White lines worn into blue pigment, parting around three circles that stay untouched" style="background-image:url(assets/detour.webp)"></div><h3>Safety and reliability</h3><p>When agents fail as they act through tools, and why.</p></a>
     <a class="card" href="research.html#science"><div class="pic" data-bed="join" role="img" aria-label="White points in blue pigment, joined by thin worn paths" style="background-image:url(assets/join.webp)"></div><h3>Agents that do research</h3><p>What AI systems decide when they run science, on what evidence, and where people step in.</p></a>
   </div>
 </section>
 <section class="tint"><div class="wrap"><div class="head"><h2>What I have done so far</h2><a href="experience.html">All experience</a></div>
   <dl class="posts">
+    <div><dt><a href="experience.html#arizona">Experiments on LLM agents</a></dt><dd>I lead a project, designing and running controlled experiments on public agent benchmarks.</dd><dd class="when">University of Arizona, now</dd></div>
+    <div><dt><a href="research.html#science">Case studies of AI scientists</a></dt><dd>AlphaEvolve, AI <span class="nb">Co-Scientist</span>, AI Scientist&nbsp;v2, Coscientist and Agent Laboratory, each studied in detail.</dd><dd class="when">University of Alabama, now</dd></div>
     <div><dt><a href="research.html#built">A small language model</a></dt><dd>Pretrained from scratch in PyTorch on one consumer GPU, then tuned with supervised fine-tuning, LoRA, DPO and distillation.</dd><dd class="when">Project</dd></div>
-    <div><dt><a href="research.html#science">Case studies of AI scientists</a></dt><dd>What AlphaEvolve, AI Co-Scientist, AI Scientist&nbsp;v2, Coscientist and Agent Laboratory decide, on what evidence, and where people step in.</dd><dd class="when">University of Alabama, now</dd></div>
     <div><dt><a href="experience.html#bytedance">Evaluation of the Doubao model</a></dt><dd>Found that short, ambiguous queries were the main way it failed, and revised prompts to raise intent accuracy by 18% (relative).</dd><dd class="when">ByteDance, 2024</dd></div>
     <div><dt><a href="experience.html#cas">Failures in lane detection</a></dt><dd>Traced about 40% of failures to low-contrast or noisy inputs, then addressed them with scene-dependent thresholding and denoising.</dd><dd class="when">Chinese Academy of Sciences, 2023</dd></div>
   </dl></div>
@@ -57,8 +58,8 @@
 <footer class="end" data-bed="open"><div class="wrap">
   <div><p class="big"><a class="quiet" href="mailto:kaz044@ucsd.edu">kaz044@ucsd.edu</a></p>
   <ul class="quiet"><li><a href="https://github.com/Kaiseryy">GitHub</a></li><li><a href="cv.pdf">CV as PDF</a></li></ul></div>
-  <p class="note quiet">The lines in the blue are drawn live by thousands of simple agents. Each one follows the marks that others have left. Move across them and they will follow you.</p>
+  <p class="note quiet">The lines in the blue are drawn live by thousands of simple simulated walkers. Each one follows the marks that others have left. Move across them and they will follow you.</p>
 </div><i></i></footer>
-<script src="site.js?v=10"></script>
+<script src="site.js?v=11"></script>
 </body>
 </html>

@@ -20,21 +20,21 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/is.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/pigment.webp" as="image">
-<link rel="stylesheet" href="site.css?v=7">
+<link rel="stylesheet" href="site.css?v=8">
 </head>
 <body>
 <header class="top" data-bed="open"><nav aria-label="Pages"><div class="wrap"><a class="mark" href="./">Kai Zhang</a><ul><li><a href="./">Home</a></li><li><a href="research.html" aria-current="page">Research</a></li><li><a href="experience.html">Experience</a></li><li><a href="cv.html">CV</a></li></ul></div></nav>
-  <div class="wrap title two"><div><h1><span class="quiet">Research</span></h1><p class="quiet">I study LLM agents, the programs in which a language model decides what to do next and then does it. The figures show the idea behind each question. They are not results.</p></div>
-  <ul class="three"><li><a class="quiet" href="#memory">What does an agent do with what it has written down?</a></li><li><a class="quiet" href="#safety">When do agents fail as they act, and why?</a></li><li><a class="quiet" href="#science">What does an AI system decide when it runs science?</a></li></ul></div><i></i></header>
+  <div class="wrap title two"><div><h1><span class="quiet">Research</span></h1><p class="quiet">I ask three questions about LLM agents. The figures show the idea behind each one. They are not results.</p></div>
+  <ul class="three"><li><a class="quiet" href="#memory">Agent memory</a></li><li><a class="quiet" href="#safety">Safety and reliability</a></li><li><a class="quiet" href="#science">Agents that do research</a></li><li><a class="quiet" href="#built">A language model from scratch</a></li></ul></div><i></i></header>
 <main class="figs">
 <section id="memory">
   <div class="wrap say"><h2>Agent memory</h2><div><p class="ask">What does an agent do with what it has written down?</p><p>An agent that works across many sessions has to keep notes. Those notes come back later as part of what it reads, so they shape what it does next. I study how that happens, and how agents can improve themselves through their own experience.</p></div></div>
   <div class="bed band" data-bed="fade"><i></i><i class="b"></i></div>
   <div class="wrap under"><p class="scale"><span>Marks fade at once</span><b></b><span>Marks last</span></p>
-    <p class="cap">The same simple walkers everywhere, each following the marks it meets. Only one thing changes from left to right: how long a mark lasts. <span class="live">Draw across the blue and see what is kept.</span></p><button class="act live" type="button" data-do="stroke">Draw a line across</button></div>
+    <p class="cap">Each walker follows the marks it meets and leaves its own, as an agent does with its notes. Only one thing changes from left to right: how long a mark lasts. <span class="live">Draw across the blue and see what is kept.</span></p><button class="act live" type="button" data-do="stroke">Draw a line across</button></div>
 </section>
 <section class="wrap" id="safety">
-  <div class="say"><h2>Safety and reliability</h2><div><p class="ask">When do agents fail as they act, and why?</p><p>Agents act through tools: they run programs, call services and change files. I look at when this goes wrong, and I use controlled experiments on public benchmarks to find out what caused it.</p></div></div>
+  <div class="say"><h2>Safety and reliability</h2><div><p class="ask">When do agents fail as they act, and why?</p><p>Agents act through tools: they run programs, call services and change files. I look at when this goes wrong, and I use controlled experiments on public benchmarks to find out what caused it.</p><p>I have looked for causes of failure before, in <a href="experience.html#cas">a lane detection pipeline</a> and in <a href="experience.html#bytedance">the Doubao language model</a>.</p></div></div>
   <div class="runs">
     <p><b>First run</b></p><div class="bed" data-bed="before"></div>
     <p><b>Second run</b> <span>One disc added</span></p><div class="bed" data-bed="after"><button class="disc live" type="button" role="slider" aria-label="Place of the disc" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30" aria-describedby="how">Drag</button></div>
@@ -43,17 +43,17 @@
 </section>
 <section class="bed sea" id="science" data-bed="web"><i></i>
   <div class="wrap split"><div class="tell"><h2><span class="quiet">Agents that do research</span></h2><p class="ask quiet">What does an AI system decide when it runs science?</p><p class="quiet">Some systems now propose hypotheses, write code and run experiments on their own. I study what they decide, on what evidence, and where people step in.</p>
-    <p class="lead quiet">I have written detailed case studies of these systems. The links lead to their papers.</p>
-    <ul class="systems quiet"><li><a href="https://arxiv.org/abs/2506.13131">AlphaEvolve</a><span>arXiv</span></li><li><a href="https://arxiv.org/abs/2502.18864">AI Co-Scientist</a><span>arXiv</span></li><li><a href="https://arxiv.org/abs/2504.08066">AI Scientist&nbsp;v2</a><span>arXiv</span></li><li><a href="https://doi.org/10.1038/s41586-023-06792-0">Coscientist</a><span>Nature</span></li><li><a href="https://arxiv.org/abs/2501.04227">Agent Laboratory</a><span>arXiv</span></li></ul></div>
+    <p class="lead quiet">I have written detailed case studies of these five systems. The links go to the original papers, by other authors.</p>
+    <ul class="systems quiet"><li><a href="https://arxiv.org/abs/2506.13131">AlphaEvolve</a><span>Original paper, arXiv</span></li><li><a href="https://arxiv.org/abs/2502.18864">AI Co-Scientist</a><span>Original paper, arXiv</span></li><li><a href="https://arxiv.org/abs/2504.08066">AI Scientist&nbsp;v2</a><span>Original paper, arXiv</span></li><li><a href="https://doi.org/10.1038/s41586-023-06792-0">Coscientist</a><span>Original paper, Nature</span></li><li><a href="https://arxiv.org/abs/2501.04227">Agent Laboratory</a><span>Original paper, arXiv</span></li></ul></div>
     <div class="field"></div>
-    <div class="step"><p class="cap quiet">Two points are joined when no other point lies between them. <span class="live">Step in: press between the points to add one, and the walkers rework their paths.</span></p>
+    <div class="step"><p class="cap quiet">Two points are joined when the smallest circle through both holds no other point. <span class="live">Step in: press between the points to add one, and the walkers rework their paths.</span></p>
       <p class="does live"><button class="act" type="button" data-do="point">Add a point</button><button class="act" type="button" data-do="clear" disabled>Start again</button></p><p class="told quiet" id="told" role="status"></p></div>
   </div><i class="b"></i>
 </section>
 <section class="wrap" id="built">
   <div class="say"><h2>A language model from scratch</h2><div><p>Following the open-source <a href="https://github.com/jingyaogong/minimind">MiniMind</a> project, I pretrained a decoder-only Transformer in PyTorch on one consumer GPU, then applied supervised fine-tuning, LoRA, DPO and distillation. I implemented RoPE, GQA, RMSNorm, SwiGLU and a Mixture-of-Experts variant.</p></div></div>
   <div class="bed line" data-bed="arcs2"><fieldset class="words"><legend class="sr">To understand these models, I built a small one. Pick a word to see which words the model can use there.</legend><label><input type="radio" name="word" value="To"><span>To</span></label><label><input type="radio" name="word" value="understand"><span>understand</span></label><label><input type="radio" name="word" value="these"><span>these</span></label><label><input type="radio" name="word" value="models"><span>models,</span></label><label><input type="radio" name="word" value="I"><span>I</span></label><label><input type="radio" name="word" value="built"><span>built</span></label><label><input type="radio" name="word" value="a"><span>a</span></label><label><input type="radio" name="word" value="small"><span>small</span></label><label><input type="radio" name="word" value="one" checked><span>one.</span></label></fieldset></div>
-  <p class="cap"><span class="pickme">Pick a word.</span> A decoder-only model never looks ahead. <span id="sees" role="status">At “one” it can use the eight words before it.</span></p>
+  <p class="cap"><span class="pickme">Pick a word.</span> A decoder-only model never looks ahead. <span id="sees" role="status">At “one” it can use that word and the eight before it.</span></p>
 </section>
 <section class="tint"><div class="wrap"><div class="head"><h2>Who I work with</h2></div>
   <dl class="posts">
@@ -65,8 +65,8 @@
 <footer class="end" data-bed="open"><div class="wrap">
   <div><p class="big"><a class="quiet" href="mailto:kaz044@ucsd.edu">kaz044@ucsd.edu</a></p>
   <ul class="quiet"><li><a href="https://github.com/Kaiseryy">GitHub</a></li><li><a href="cv.pdf">CV as PDF</a></li></ul></div>
-  <p class="note quiet">The lines in the blue are drawn live by thousands of simple agents. Each one follows the marks that others have left. Move across them and they will follow you.</p>
+  <p class="note quiet">The lines in the blue are drawn live by thousands of simple simulated walkers. Each one follows the marks that others have left. Move across them and they will follow you.</p>
 </div><i></i></footer>
-<script src="site.js?v=10"></script>
+<script src="site.js?v=11"></script>
 </body>
 </html>
