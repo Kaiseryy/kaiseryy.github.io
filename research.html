@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Research, Kai Zhang</title>
+<meta name="description" content="What Kai Zhang works on: agent memory, the safety and reliability of agents, and agents that do research.">
+<meta name="theme-color" content="#1230b4">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="touch.png">
+<link rel="canonical" href="https://kaiseryy.github.io/research.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kaiseryy.github.io/research.html">
+<meta property="og:title" content="Research, Kai Zhang">
+<meta property="og:description" content="What Kai Zhang works on: agent memory, the safety and reliability of agents, and agents that do research.">
+<meta property="og:image" content="https://kaiseryy.github.io/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kai Zhang standing in front of deep blue pigment crossed by fine white trails">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/is.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=1">
+</head>
+<body>
+<header class="top" data-bed="open"><nav aria-label="Pages"><div class="wrap"><a class="mark" href="./">Kai Zhang</a><ul><li><a href="./">Home</a></li><li><a href="research.html" aria-current="page">Research</a></li><li><a href="experience.html">Experience</a></li><li><a href="cv.html">CV</a></li></ul></div></nav>
+  <div class="wrap title"><h1><span class="quiet">Research</span></h1><p class="quiet">I study LLM agents, the programs in which a language model decides what to do next and then does it. Three questions interest me most.</p></div><i></i></header>
+<main>
+<section class="wrap topic" id="memory"><div class="pic" data-bed="loops" role="img" aria-label="White loops worn into blue pigment, all leaving from one point and coming back to it" style="background-image:url(assets/loops.webp)"></div><div><h2>Agent memory</h2><p class="ask">What does an agent do with what it has written down?</p><p>An agent that works across many sessions has to keep notes. Those notes come back later as part of what it reads, so they shape what it does next. I study how that happens, and how agents can improve themselves through their own experience.</p></div></section>
+<section class="wrap topic flip" id="safety"><div class="pic" data-bed="detour" role="img" aria-label="White lines worn into blue pigment, parting around three circles that stay untouched" style="background-image:url(assets/detour.webp)"></div><div><h2>Safety and reliability</h2><p class="ask">When do agents fail as they act, and why?</p><p>Agents act through tools: they run programs, call services and change files. I look at when this goes wrong, and I use controlled experiments on public benchmarks to find out what caused it.</p></div></section>
+<section class="wrap topic" id="science"><div class="pic" data-bed="join" role="img" aria-label="White points in blue pigment, joined by thin worn paths" style="background-image:url(assets/join.webp)"></div><div><h2>Agents that do research</h2><p class="ask">What does an AI system decide when it runs science?</p><p>Some systems now propose hypotheses, write code and run experiments on their own. I study what they decide, on what evidence, and where people step in.</p>
+  <p>Systems I have written detailed case studies of: <a href="https://arxiv.org/abs/2506.13131">AlphaEvolve</a>, <a href="https://arxiv.org/abs/2502.18864">AI Co-Scientist</a>, <a href="https://arxiv.org/abs/2504.08066">AI Scientist&nbsp;v2</a>, <a href="https://doi.org/10.1038/s41586-023-06792-0">Coscientist</a> and <a href="https://arxiv.org/abs/2501.04227">Agent Laboratory</a>.</p></div></section>
+<section class="tint"><i></i><div class="wrap"><div class="head"><h2>Who I work with</h2></div>
+  <dl class="posts">
+    <div><dt><a href="https://infosci.arizona.edu/person/lingyao-li">Prof.&nbsp;Lingyao&nbsp;Li</a></dt><dd>Sociotechnical AI Lab, University of Arizona. I lead a project on LLM agents and contribute to the lab’s work on agent evaluation and AI for health.</dd><dd class="when">since Nov 2026</dd></div>
+    <div><dt><a href="https://runlongyu.github.io">Prof.&nbsp;Runlong&nbsp;Yu</a></dt><dd>University of Alabama. I study AI systems that carry out scientific research.</dd><dd class="when">since Nov 2026</dd></div>
+  </dl></div><i class="b"></i>
+</section>
+<section class="wrap topic last" id="built"><div class="pic" data-bed="arcs" role="img" aria-label="A row of nine white marks in blue pigment, joined by arcs" style="background-image:url(assets/arcs.webp)"></div><div><h2>A language model from scratch</h2><p class="ask">To understand these models, I built a small one.</p><p>Following the open-source <a href="https://github.com/jingyaogong/minimind">MiniMind</a> project, I pretrained a decoder-only Transformer in PyTorch on one consumer GPU, then applied supervised fine-tuning, LoRA, DPO and distillation. I implemented RoPE, GQA, RMSNorm, SwiGLU and a Mixture-of-Experts variant.</p></div></section>
+</main>
+<footer class="end" data-bed="open"><div class="wrap">
+  <p class="big"><a class="quiet" href="mailto:kaz044@ucsd.edu">kaz044@ucsd.edu</a></p>
+  <ul class="quiet"><li><a href="https://github.com/Kaiseryy">GitHub</a></li><li><a href="cv.pdf">CV as PDF</a></li></ul>
+  <p class="note quiet">The lines in the blue are drawn live by thousands of simple agents. Each one follows the marks that others have left. Move across them and they will follow you.</p>
+</div><i></i></footer>
+<script src="site.js?v=1"></script>
+</body>
+</html>
