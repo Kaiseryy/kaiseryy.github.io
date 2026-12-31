@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://kaiseryy.github.io/">
 <meta property="og:title" content="Kai Zhang">
 <meta property="og:description" content="Kai Zhang, master’s student in computer science at UC San Diego, working on LLM agents.">
-<meta property="og:image" content="https://kaiseryy.github.io/og.jpg?v=6">
+<meta property="og:image" content="https://kaiseryy.github.io/og.jpg?v=7">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A photo of Kai Zhang by the water, on deep blue pigment crossed by fine white lines">
@@ -21,7 +21,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kai Zhang","url":"https://kaiseryy.github.io/","image":"https://kaiseryy.github.io/og.jpg","description":"Master’s student in computer science at UC San Diego, working on LLM agents.","affiliation":{"@type":"CollegeOrUniversity","name":"University of California San Diego"},"sameAs":["https://github.com/Kaiseryy"]}</script>
 <link rel="preload" href="fonts/is.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/pigment.webp" as="image">
-<link rel="stylesheet" href="site.css?v=3">
+<link rel="stylesheet" href="site.css?v=5">
 <link rel="preload" href="assets/portrait.webp" as="image">
 </head>
 <body>
@@ -34,29 +34,31 @@
       <p class="quiet">I am also a remote research assistant with <a href="https://infosci.arizona.edu/person/lingyao-li">Prof.&nbsp;Lingyao&nbsp;Li</a> at the University of Arizona and <a href="https://runlongyu.github.io">Prof.&nbsp;Runlong&nbsp;Yu</a> at the University of Alabama. Before San Diego, I studied computer science at the University of Huddersfield in the UK.</p>
       <ul class="links quiet"><li><a href="mailto:kaz044@ucsd.edu">kaz044@ucsd.edu</a></li><li><a href="https://github.com/Kaiseryy">GitHub</a></li><li><a href="cv.html">CV</a></li></ul>
     </div>
-    <img class="fig" src="assets/portrait.webp" width="1040" height="1300" alt="Kai Zhang standing by the water with both hands in the pockets">
+    <img class="fig" src="assets/portrait.webp" width="840" height="1050" alt="Kai Zhang standing by the water with both hands in the pockets">
   </div><i></i></header>
 <main>
 <section class="wrap"><div class="head"><h2>Research interests</h2><a href="research.html">More on my research</a></div>
-  <div class="cards">
+  <div class="bed strip" data-bed="strip" role="img" aria-label="White lines worn into blue pigment. On the left they loop out from one point and come back to it, in the middle they part around two circles, on the right they join scattered points"></div>
+  <div class="cards under-strip">
     <a class="card" href="research.html#memory"><div class="pic" data-bed="loops" role="img" aria-label="White loops worn into blue pigment, all leaving from one point and coming back to it" style="background-image:url(assets/loops.webp)"></div><h3>Agent memory</h3><p>How an agent’s own notes shape what it does later, and how agents improve themselves through them.</p></a>
     <a class="card" href="research.html#safety"><div class="pic" data-bed="detour" role="img" aria-label="White lines worn into blue pigment, parting around three circles that stay untouched" style="background-image:url(assets/detour.webp)"></div><h3>Safety and reliability</h3><p>When agents fail as they act through tools, and why.</p></a>
     <a class="card" href="research.html#science"><div class="pic" data-bed="join" role="img" aria-label="White points in blue pigment, joined by thin worn paths" style="background-image:url(assets/join.webp)"></div><h3>Agents that do research</h3><p>What AI systems decide when they run science, on what evidence, and where people step in.</p></a>
   </div>
 </section>
-<section class="tint"><i></i><div class="wrap"><div class="head"><h2>Where I am now</h2><a href="experience.html">All experience</a></div>
+<section class="tint"><div class="wrap"><div class="head"><h2>What I have done so far</h2><a href="experience.html">All experience</a></div>
   <dl class="posts">
-    <div><dt>UC San Diego</dt><dd>M.S. in Computer Science</dd><dd class="when">since Sep 2026</dd></div>
-    <div><dt>University of Arizona</dt><dd>Remote research assistant with Prof. Lingyao Li, leading a project on LLM agents</dd><dd class="when">since Nov 2026</dd></div>
-    <div><dt>University of Alabama</dt><dd>Remote research assistant with Prof. Runlong Yu, on AI systems that do science</dd><dd class="when">since Nov 2026</dd></div>
+    <div><dt><a href="research.html#built">A small language model</a></dt><dd>Pretrained from scratch in PyTorch on one consumer GPU, then tuned with supervised fine-tuning, LoRA, DPO and distillation.</dd><dd class="when">Project</dd></div>
+    <div><dt><a href="research.html#science">Case studies of AI scientists</a></dt><dd>What AlphaEvolve, AI Co-Scientist, AI Scientist&nbsp;v2, Coscientist and Agent Laboratory decide, on what evidence, and where people step in.</dd><dd class="when">University of Alabama, now</dd></div>
+    <div><dt><a href="experience.html#bytedance">Evaluation of the Doubao model</a></dt><dd>Found that short, ambiguous queries were the main way it failed, and revised prompts to raise intent accuracy by 18% (relative).</dd><dd class="when">ByteDance, 2024</dd></div>
+    <div><dt><a href="experience.html#cas">Failures in lane detection</a></dt><dd>Traced about 40% of failures to low-contrast or noisy inputs, then addressed them with scene-dependent thresholding and denoising.</dd><dd class="when">Chinese Academy of Sciences, 2023</dd></div>
   </dl></div>
 </section>
 </main>
 <footer class="end" data-bed="open"><div class="wrap">
-  <p class="big"><a class="quiet" href="mailto:kaz044@ucsd.edu">kaz044@ucsd.edu</a></p>
-  <ul class="quiet"><li><a href="https://github.com/Kaiseryy">GitHub</a></li><li><a href="cv.pdf">CV as PDF</a></li></ul>
+  <div><p class="big"><a class="quiet" href="mailto:kaz044@ucsd.edu">kaz044@ucsd.edu</a></p>
+  <ul class="quiet"><li><a href="https://github.com/Kaiseryy">GitHub</a></li><li><a href="cv.pdf">CV as PDF</a></li></ul></div>
   <p class="note quiet">The lines in the blue are drawn live by thousands of simple agents. Each one follows the marks that others have left. Move across them and they will follow you.</p>
 </div><i></i></footer>
-<script src="site.js?v=5"></script>
+<script src="site.js?v=7"></script>
 </body>
 </html>
